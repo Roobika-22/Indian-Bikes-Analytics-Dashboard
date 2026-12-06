@@ -38,7 +38,7 @@ To analyze bike market data and present meaningful insights through an interacti
 
 ## 📷 Dashboard Preview
 
-![Indian Bikes Analytics Dashboard](dashboard_preview.png)
+![Indian Bikes Analytics Dashboard](Screenshot%202026-12-06%20231211.png)
 
 ## 👩‍💻 Created Using
 Microsoft Excel
